@@ -1,4 +1,7 @@
 # 🚀 Murugesan S - Developer Portfolio
+## 🌐 Live Demo
+
+🔗 Portfolio: https://murugesan-dev.vercel.app/
 
 A modern, responsive, recruiter-friendly portfolio website built using React, Vite, Tailwind CSS, and EmailJS.
 
